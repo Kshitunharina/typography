@@ -6,7 +6,6 @@
   font-size: 14px;
   color: #928787;
   font-weight: lighter;
-  font-family: Georgia, "Times New Roman", Times, serif;
 }
 
 .a,
@@ -39,7 +38,7 @@
 }
 
 .textdec {
-  text-decoration: underline; /*underline,line-through*/
+  text-decoration: overline; /*underline,line-through*/
   text-transform: capitalize;
 }
 
@@ -48,7 +47,7 @@
 }
 
 .indent {
-  text-indent: 20px;
+  text-indent: 50px;
 }
 .boxshadow {
   height: 200px;
